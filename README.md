@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ian-flores/ian-flores/master/ian_hero.svg" width="100%">
+  <a href="https://ian-flores.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
+      <img src="hero-light.svg" width="100%" alt="Ian Flores Siaca builds the platforms data science teams run on, from Kubernetes operators to GPU clusters. Principal Software Engineer, Posit PBC.">
+    </picture>
+  </a>
 </p>
 
-Principal Software Engineer at [Posit PBC](https://posit.co). Silently yelling at sand.
+Silently yelling at sand.
