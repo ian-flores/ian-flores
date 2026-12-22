@@ -7,5 +7,3 @@
     </picture>
   </a>
 </p>
-
-<p align="center"><a href="film.mp4">Watch it with a pause button</a></p>
